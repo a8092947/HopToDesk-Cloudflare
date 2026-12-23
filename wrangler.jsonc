@@ -1,5 +1,5 @@
 {
-  "name": "hoptodesk-signal",
+  "name": "hoptodesk-cloudflare",
   "main": "index.js",
   "compatibility_date": "2024-12-01",
   "durable_objects": {
@@ -13,8 +13,7 @@
   "migrations": [
     {
       "tag": "v1",
-      "new_classes": ["SessionGroup"]
+      "new_sqlite_classes": ["SessionGroup"]
     }
   ]
 }
-
