@@ -1,0 +1,20 @@
+{
+  "name": "hoptodesk-signal",
+  "main": "index.js",
+  "compatibility_date": "2024-12-01",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "group",
+        "class_name": "SessionGroup"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_classes": ["SessionGroup"]
+    }
+  ]
+}
+
